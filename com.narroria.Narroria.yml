@@ -25,8 +25,8 @@ modules:
       - cp -r usr/* /app/
     sources:
       - type: file
-        url: https://narroria.com/releases/Narroria-IWE-1.0.1-amd64.deb
-        sha256: f4a023b3098c1085b3b368ac8833887d2079957d8c990ef035a44cb6062c34a4
+        url: https://narroria.com/releases/Narroria-IWE-1.0.2-amd64.deb
+        sha256: d9e6e734d0334dae7322437689ab9a858a4c7c6888b623df1e16795ab52ef81f
         dest-filename: Narroria.deb
       - type: file
         path: narroria-wrapper
